@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "pixcakeai-public.oss-cn-hangzhou.aliyuncs.com"
+      ],
+      "domain_suffix": [
+        "pixcakeai.com",
+        "pixcheese.com"
+      ]
+    }
+  ]
+}
